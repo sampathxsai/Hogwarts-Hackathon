@@ -1,0 +1,9 @@
+{
+  "lock": false,
+  "imports": {},
+  "tasks": {},
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": ["deno.window"]
+  }
+}
